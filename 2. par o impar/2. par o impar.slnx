@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="../10. angulo/10. angulo.csproj" />
+  <Project Path="../11. impuesto/11. impuesto.csproj" />
+  <Project Path="../12. clasificacion de numero/12. clasificacion de numero.csproj" />
+  <Project Path="../13. año/13. año.csproj" />
+  <Project Path="../3.  mayor de edad/3.  mayor de edad.csproj" />
+  <Project Path="../4. mutiplo de 5/4. mutiplo de 5.csproj" />
+  <Project Path="../5. descuento por edad/5. descuento por edad.csproj" />
+  <Project Path="../6.calificacion/6.calificacion.csproj" />
+  <Project Path="../7. semana/7. semana.csproj" />
+  <Project Path="../8. numero mayor/8. numero mayor.csproj" />
+  <Project Path="../9.  mayor de tres/9.  mayor de tres.csproj" />
+  <Project Path="2. par o impar.csproj" />
+</Solution>
